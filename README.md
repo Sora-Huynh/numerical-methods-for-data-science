@@ -22,7 +22,7 @@ A self-study notebook with exercises, following the course AS2069 *Numerical Met
 ```
 book/         the notebook (PDF, Vietnamese and English)
 exercises/    one folder per lecture
-exams/        practice midterm and final exams
+exams/        practice midterm and final exams with solutions
 ```
 
 Each lecture folder contains:
@@ -30,7 +30,9 @@ Each lecture folder contains:
 | File | Content |
 |---|---|
 | `exercises_vi.pdf`, `exercises_en.pdf` | Written problems, then coding problems |
+| `solutions_vi.pdf`, `solutions_en.pdf` | Detailed solutions |
 | `code.ipynb` | Coding exercises with `TODO` parts and check cells |
+| `code_solutions.ipynb` | Completed notebook with outputs |
 
 ## Practice exams
 
@@ -39,7 +41,7 @@ Each lecture folder contains:
 | Midterm | `exams/midterm/midterm_01` to `midterm_04` | 70 minutes | Binary numbers and rounding, LU or Cholesky, CSR, Jacobi or Gauss-Seidel with error bounds, least squares |
 | Final | `exams/final/final_01` to `final_04` | 90 minutes | QR least squares, SVD, PCA, reverse-mode autodiff, Gradient Descent |
 
-Each folder contains `exam_vi.pdf` and `exam_en.pdf`.
+Each folder contains the papers `exam_vi.pdf`, `exam_en.pdf` and the step-by-step solutions `solutions_vi.pdf`, `solutions_en.pdf`.
 
 ## Getting started
 
