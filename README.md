@@ -36,8 +36,8 @@ Each lecture folder contains:
 
 | Exam | Papers | Time | Content |
 |---|---|---|---|
-| Midterm | `exams/midterm/midterm_01` to `midterm_04` | 90 minutes | Binary numbers and rounding, LU or Cholesky, CSR, Jacobi or Gauss-Seidel with error bounds, least squares |
-| Final | `exams/final/final_01` to `final_04` | 70 minutes | QR least squares, SVD, PCA, reverse-mode autodiff, Gradient Descent |
+| Midterm | `exams/midterm/midterm_01` to `midterm_04` | 70 minutes | Binary numbers and rounding, LU or Cholesky, CSR, Jacobi or Gauss-Seidel with error bounds, least squares |
+| Final | `exams/final/final_01` to `final_04` | 90 minutes | QR least squares, SVD, PCA, reverse-mode autodiff, Gradient Descent |
 
 Each folder contains `exam_vi.pdf` and `exam_en.pdf`.
 
